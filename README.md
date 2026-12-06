@@ -12,7 +12,7 @@
 * **CRUD система:** Возможность добавлять карточки с курсами (CREATE), изменять(UPDATE) и удалять(DELETE).
 * **Конвертер игровых валют:** Добавлена возможность конвертировать игровые валюты на реальные. Конвертация валют возможна из таких игр, как: Cyberpunk 2077, The Elders ScrollsV: Skyrim, World of Warcraft, The Witcher 3: Wild Hunt, 7 Days to Die. И 4 реальных валюты: USD, KGS, RUB, CNY.
 
-## 🚀 Используемые технологии:
+## 🚀 Используемые технологии:вапав
 * HTML5 / CSS3
 * JavaScript (ES6+, Fetch API, DOM manipulation)
 * Git & GitHub Pages
