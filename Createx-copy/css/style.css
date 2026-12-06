@@ -953,3 +953,170 @@ html, body {
 .btn-action-delete:hover {
   background: #e03b3b;
 }
+
+/* ======================== GAME CURRENCY CONVERTER ================================== */
+/* ======================== GAME CURRENCY CONVERTER ================================== */
+
+.converter {
+  padding-top: 180px;
+  padding-bottom: 180px;
+}
+
+.converter__heading {
+  margin-bottom: 60px;
+}
+
+.converter__box {
+  background: #f4f5f7;
+  border: 1px solid #e5e8ed;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.converter__row {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.converter__label {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+  color: #1e212c;
+}
+
+.converter__input,
+.converter__select {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 16px;
+  background: #fff;
+  color: #424551;
+  border: 1px solid #d7dadd;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.converter__input:focus,
+.converter__select:focus {
+  border-color: #ff3f3a;
+  box-shadow: 0 0 0 3px rgba(255, 63, 58, 0.12);
+}
+
+.converter__input::placeholder {
+  color: #9a9ca5;
+}
+
+.converter__swap-btn {
+  height: 46px;
+  padding: 0 18px;
+  background: #fff;
+  color: #ff3f3a;
+  border: 1.5px solid #ff3f3a;
+  border-radius: 4px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  flex: 0 0 auto;
+}
+
+.converter__swap-btn:hover {
+  background: #ff3f3a;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.converter__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.converter__btn {
+  border: none;
+  cursor: pointer;
+}
+
+.converter__result {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background: #fff;
+  border-left: 4px solid #ff3f3a;
+  border-radius: 4px;
+  border-top: 1px solid #e5e8ed;
+  border-right: 1px solid #e5e8ed;
+  border-bottom: 1px solid #e5e8ed;
+}
+
+.converter__result-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #787a80;
+  margin-bottom: 6px;
+}
+
+.converter__result-value {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1e212c;
+  display: block;
+}
+
+.converter__rate-info {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #787a80;
+}
+
+.converter__rates-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.converter__rate-card {
+  background: #fff;
+  border: 1px solid #e5e8ed;
+  border-radius: 6px;
+  padding: 14px 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.converter__rate-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(30, 33, 44, 0.06);
+}
+
+.converter__rate-game {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ff3f3a;
+  display: block;
+}
+
+.converter__rate-name {
+  font-weight: 700;
+  color: #1e212c;
+  margin: 4px 0;
+  display: block;
+}
+
+.converter__rate-val {
+  font-size: 14px;
+  color: #424551;
+}
