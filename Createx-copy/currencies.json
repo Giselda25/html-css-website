@@ -1,0 +1,86 @@
+{
+  "base": "USD",
+  "currencies": [
+    {
+      "code": "USD",
+      "name": "Доллар США",
+      "symbol": "$",
+      "type": "real",
+      "source": "Реальная валюта",
+      "usd_rate": 1.0,
+      "basis": "Базовая валюта расчёта (1 USD = 1.00 USD)."
+    },
+    {
+      "code": "KGS",
+      "name": "Кыргызский сом",
+      "symbol": "сом",
+      "type": "real",
+      "source": "Кыргызская Республика",
+      "usd_rate": 0.011435,
+      "basis": "Рыночный ориентир: ~87.45 KGS за 1 USD."
+    },
+    {
+      "code": "RUB",
+      "name": "Российский рубль",
+      "symbol": "₽",
+      "type": "real",
+      "source": "Российская Федерация",
+      "usd_rate": 0.012058,
+      "basis": "Рыночный ориентир: ~82.93 RUB за 1 USD."
+    },
+    {
+      "code": "CNY",
+      "name": "Китайский юань",
+      "symbol": "¥",
+      "type": "real",
+      "source": "Китайская Народная Республика",
+      "usd_rate": 0.149925,
+      "basis": "Рыночный ориентир: ~6.67 CNY за 1 USD."
+    },
+    {
+      "code": "EDD",
+      "name": "Евродоллар (Эдди)",
+      "symbol": "eb",
+      "type": "game",
+      "source": "Cyberpunk 2077",
+      "usd_rate": 0.3,
+      "basis": "Рыночный ориентир: 1 EDD = 0.3 USD."
+    },
+    {
+      "code": "CRN",
+      "name": "Новиградская крона",
+      "symbol": "крон",
+      "type": "game",
+      "source": "The Witcher 3: Wild Hunt",
+      "usd_rate": 1.8,
+      "basis": "Рыночный ориентир: 1 CRN = 1.8 USD."
+    },
+    {
+      "code": "SPT",
+      "name": "Септим",
+      "symbol": "септ.",
+      "type": "game",
+      "source": "The Elder Scrolls V: Skyrim",
+      "usd_rate": 0.92,
+      "basis": "Рыночный ориентир: 1 SPT = 0.92 USD."
+    },
+    {
+      "code": "WOWG",
+      "name": "Золотая монета (1 = 1g)",
+      "symbol": "g",
+      "type": "game",
+      "source": "World of Warcraft",
+      "usd_rate": 0.15,
+      "basis": "Рыночный ориентир: 1 WOWG = 0.15 USD."
+    },
+    {
+      "code": "DUKE",
+      "name": "Жетон Дюка",
+      "symbol": "жетон",
+      "type": "game",
+      "source": "7 Days to Die",
+      "usd_rate": 0.75,
+      "basis": "Рыночный ориентир: 1 DUKE = 0.75 USD."
+    }
+  ]
+}
