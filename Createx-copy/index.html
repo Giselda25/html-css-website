@@ -431,11 +431,58 @@
       </section>
       <!-- Контейнер для карточек -->
       <div id="courses-container" class="courses-grid"></div>
+      <!-- Конвертер игровых валют -->
+      <section class="converter reveal" id="game-converter">
+        <div class="container">
+          <div class="converter__inner">
+            <div class="converter__heading heading heading--text-center">
+              <p class="heading__subtitle">Игровая валюта</p>
+              <h2 class="heading__title">Конвертер игровой валюты</h2>
+            </div>
+            <div class="converter__box">
+              <form class="converter__form" id="currency-converter-form">
+                <div class="converter__row">
+                  <label class="converter__label" for="converter-amount">
+                    Сумма
+                    <input type="number" class="converter__input" id="converter-amount" min="0" step="any" value="100"
+                      placeholder="Введите сумму" required>
+                  </label>
+                  <label class="converter__label" for="converter-from">
+                    From Currency
+                    <select class="converter__select" id="converter-from" required>
+                      <option value="">Загрузка валют...</option>
+                    </select>
+                  </label>
+                  <button type="button" class="converter__swap-btn" id="converter-swap" title="Swap currencies">
+                    &#8646;
+                  </button>
+                  <label class="converter__label" for="converter-to">
+                    To Currency
+                    <select class="converter__select" id="converter-to" required>
+                      <option value="">Загрузка валют...</option>
+                    </select>
+                  </label>
+                </div>
+                <div class="converter__actions">
+                  <button type="submit" class="converter__btn button" id="converter-submit">Конвертировать</button>
+                </div>
+              </form>
+              <div class="converter__result" id="converter-result" aria-live="polite">
+                <span class="converter__result-label">Результат:</span>
+                <strong class="converter__result-value" id="converter-result-value">Выберите валюты для конвертации</strong>
+                <p class="converter__rate-info" id="converter-rate-info"></p>
+              </div>
+              <div class="converter__rates-list" id="converter-rates-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   </div>
 </body>
 
 <!-- Подлюкченные скрипты  -->
+<script src="js/converter.js"></script> <!-- конвертер валют -->
 <script src="js/crud.js"></script> <!-- crud система -->
 <script src="js/scrol.js"></script> <!-- анимация при скролле -->
 <script src="js/modal.js"></script> <!-- Скрипт для detail, данные берутся через json -->
