@@ -64,7 +64,7 @@ function formatNumber(num) {
 
     if (!fromCurrency || !toCurrency) return;
 
-    // Переводим через базовый USD: amount * (fromRate / toRate)
+    // Перевод через базовый USD
     const converted = (amount * fromCurrency.usd_rate) / toCurrency.usd_rate;
     const oneUnitRate = fromCurrency.usd_rate / toCurrency.usd_rate;
 
